@@ -10,29 +10,31 @@
     <div class="signup-box">
         <h1>Create your account</h1>
         <p>Sign up to access the practice dashboard.</p>
-        <form>
+        <form id="signupForm" >
             <div class="row">
                 <div class="input-box">
                     <label>First Name:</label>
-                    <input type="text" placeholder="Enter First Name">
+                    <input type="text" id="firstName" placeholder="Enter First Name" required>
                 </div>
                 <div class="input-box">
                     <label>Last Name:</label>
-                    <input type="text" placeholder="Enter Last Name">
+                    <input type="text" id="lastName" placeholder="Enter Last Name" required>
                 </div>
             </div>
             <div class="input-box">
                 <label>Email Address:</label>
-                <input type="email" placeholder="Enter your email address">
+                <input type="text" id="signupEmail" placeholder="Enter your email address" required>
+                <small id="emailError" class="error"></small>
             </div>
             <div class="row">
                 <div class="input-box">
                     <label>Password:</label>
-                    <input type="password" placeholder="Enter Password">
+                    <input type="password" id="signupPassword" placeholder="Enter Password" required>
+                    <small id="passwordError" class="error"></small>
                 </div>
                 <div class="input-box">
                     <label>Confirm Password:</label>
-                    <input type="password" placeholder="confirm password">
+                    <input type="password" id="confirmPassword" placeholder="confirm password" required>
                 </div>
             </div>
             <small>
@@ -41,10 +43,11 @@
             </small>
             <div class="terms">
                 <label class="check-label">
-                    <input type="checkbox" checked>
+                    <input type="checkbox" id="terms" required>
                     <span class="checkmark"></span>
                     I agree to the terms
                 </label>
+                <small id="tremsError" class="error"></small>
             </div>
             <button type="submit">Create Account</button>
             <p class="login">
@@ -54,5 +57,6 @@
             </p>
         </form>
     </div>
+     <script src="../JAVASCRIPT/signup.js"></script>
 </body>
 </html>

@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overview</title>
+    <title>Profile Settings</title>
     <link rel="stylesheet" href="../css/profile.css">
 </head>
 <body>
     <div class="dashboard">
         <div class="sidebar">
             <div class="profile">
-                <div class="avatar">DU</div>
+                <div class="avatar" id="userInitials"></div>
                 <div class="user-info">
                     <h3>Demo User</h3>
                     <p>demo@webtech.practice</p>
@@ -30,7 +30,7 @@
             <div class="account">
                 <h4>ACCOUNT</h4>
                 <ul class="menu">
-                    <li>Sign Out</li>
+                    <li id="signOut">Sign Out</li>
                 </ul>
             </div>
         </div>
@@ -45,56 +45,63 @@
                     <div class="row">
                         <div class="input-box">
                             <label>Full Name</label>
-                            <input type="text" value="Demo User">
+                            <input type="text" id="fullName" value="Demo User">
                         </div>
                             <div class="input-box">
                                 <label>Date of Birth</label>
-                                <input type="date">
+                                <input type="date" id="dob">
                             </div>
                         </div>
                         
                     <div class="row">
                         <div class="input-box">
                             <label>Email Address</label>
-                            <input type="email" value="demo@gmail.com">
+                            <input type="email" id="email" value="demo@gmail.com">
                         </div>
                         <div class="input-box">
                             <label>Phone Number</label>
-                            <input type="text" value="+91 9876543210">
+                            <input type="text" id="phone" value="+91 9876543210">
                         </div>
                     </div>
                     <h3>Address Information</h3>
                     <div class="input-box full">
                         <label>Street Address</label>
-                        <textarea placeholder="Enter your complete address"></textarea>
+                        <textarea id="address" placeholder="Enter your complete address"></textarea>
                     </div>
                     <div class="row">
                         <div class="input-box">
                             <label>PIN Code</label>
-                            <input type="text" value="123456">
+                            <input type="text" id="pincode" value="123456">
                         </div>
                         <div class="input-box">
                             <label>City</label>
-                            <input type="text" value="Ranchi">
+                            <input type="text" id="city" value="Ranchi">
                         </div>
                     </div>
                     <div class="row">
                         <div class="input-box">
                             <label>Country</label>
-                            <input type="text" value="India">
+                            <input type="text" id="country" value="India">
                         </div>
                         <div class="input-box">
                             <label>GitHub Profile</label>
-                            <input type="text" value="https://github.com/username">
+                            <input type="text" id="github" value="https://github.com/username">
                         </div>
                     </div>
                     <div class="buttons">
-                        <button class="cancel">
+                        <span id="cancelMessage"></span>
+                        <span id="saveMessage"></span>
+                        <button class="cancel" id="cancelBtn">
                             Cancel changes
                         </button>
-                        <button class="save">Save changes</button>
+                        <button class="save" id="saveBtn">Save changes</button>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
+    <script src="../JAVASCRIPT/common.js"></script>
+    <script src="../JAVASCRIPT/profile.js"></script>
+</body>
+</html>
 

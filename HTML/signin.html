@@ -13,27 +13,29 @@ content="width=device-width, initial-scale=1.0">
             <h1>Welcome Back</h1>
             <p class="sub">Sing in to continue to your Dashboard</p>
             <label>Email Address:</label>
-            <input type="email" placeholder="Enter your email address">
+            <input type="email" id="loginEmail" placeholder="Enter your email address" required>
+            <p class="note" id="emailError"></p>
             <label>Password:</label>
-            <input type="password" placeholder="Enter your password">
-            <p class="note">Password must be at least 6 characters long.</p>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <p class="note" id="passwordError"></p>
             <div class="remember-row">
                 <label class="remember">
-                    <input type="checkbox" checked>
+                    <input type="checkbox" id="remember">
                     <span class="checkmark"></span>
                      Remember me for 30 days
                 </label>
                 <a href="#">Forgot password?</a>
             </div>
-            <button>Sign In</button>
+            <button id="loginBtn">Sign In</button>
 
             <p class="signup-link">
                 New to WebTech Practice?
-                <a href="#">Create an account</a>
+                <a href="signup.html" id="signupLink">Create an account</a>
             </p>
         </div>
 
     </div>
+    <script src="../JAVASCRIPT/signin.js"></script>
 </body>
 </html>
 
